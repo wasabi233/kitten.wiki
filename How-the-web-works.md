@@ -28,3 +28,12 @@ Server: Apache /2.2.3
 Content-Type: text/html
 Content-length: 1234
 ```
+
+- Servers
+purpose: respond HTTP request
+Static: 
+    pre-written file
+    image
+Dynamic:
+    made on the fly...
+web application
