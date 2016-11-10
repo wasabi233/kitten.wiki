@@ -69,3 +69,8 @@ and in other html, add content after the extends block:
 ```html
 {% extends "base.html" %}
 ```
+## Conclusion
+- separate different type of code
+- make more readable code
+- make more secure website
+- html can be easier to modify 
