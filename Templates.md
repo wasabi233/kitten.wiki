@@ -1,7 +1,7 @@
 # Intro to Templates -- Jinja
 A template library is a library to build complicated html library-- Jinja2
 (build into Google cloud
-[Jinja2 website](jinja.pocoo.org)
+[Jinja2 website](http://jinja.pocoo.org)
 
 ## Variable substitution 
 ```html
