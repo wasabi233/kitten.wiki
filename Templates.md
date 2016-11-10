@@ -24,3 +24,25 @@ Who are u?
 {% endif %}
 ```
 
+## For Loop Syntax
+```html
+{% for statement %}
+{% endfor %}
+```
+
+## Escaping Templates
+- Filter `|esacpe`
+```html
+{% for item in items %}
+    <li>{{ item |escape}}</li>
+{% endfor %}
+```
+- autoesacpe set to True
+```html
+jinja_env = jinja2.Environment(loader = jinja2.FileSystemLoader(template_dir),
+                                autoescape = True)
+```
+> Always automatically escape variables when possible
+> Minimize code in templates
+> Minimize html in code
+
