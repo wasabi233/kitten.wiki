@@ -6,3 +6,9 @@ user <---> web servers <---> data servers
 Link:
 | ID | votes | user | date | title | url |
 | ---|:-----:|:----:| -----:|
+
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
