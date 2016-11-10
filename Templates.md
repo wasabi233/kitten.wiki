@@ -42,7 +42,30 @@ Who are u?
 jinja_env = jinja2.Environment(loader = jinja2.FileSystemLoader(template_dir),
                                 autoescape = True)
 ```
-> Always automatically escape variables when possible
-> Minimize code in templates
-> Minimize html in code
+> Always automatically escape variables when possible<br>
+> Minimize code in templates<br>
+> Minimize html in code<br>
 
+## Template Inheritance
+title(same)<br>
+code<br>
+footer(same)<br>
+
+In `base.html`
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My templates</title>
+</head>
+<body style="margin: 0">
+    <h1 style="background-color: #ddd; color: #888; margin: 0; height: 50px">WASABI TEMPLATES!</h1>
+    {% block content %}<!-- content is the name of block -->
+    {% endblock %}
+</body>
+</html>
+```
+and in other html, add content after the extends block:
+```html
+{% extends "base.html" %}
+```
