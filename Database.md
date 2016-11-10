@@ -4,12 +4,8 @@ user <---> web servers <---> data servers
 
 ## Tables
 Link:
-ID | votes | user | date | title | url
+columns
+
+ID | votes | user | date | title | url　　　　<---row
 ---|-------|------|------|-------|----
 5  |207    |12    |1009  |lol    | http
-
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
