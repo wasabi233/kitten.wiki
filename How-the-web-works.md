@@ -31,9 +31,15 @@ Content-length: 1234
 
 - Servers
 purpose: respond HTTP request
-Static: 
+
+Static:
+ 
     pre-written file
+
     image
+
 Dynamic:
+
     made on the fly...
+
 web application
