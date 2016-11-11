@@ -48,5 +48,31 @@ ID | votes | user | date | title | url
 User:
 
 ID | name | passwd | date
----|-------|------|------
-5  |207    |12    |1009  
+---|------|--------|------
+5  |wasabi|12      |1009  
+```SQL
+select id from user where name=wasabi;
+select * from links where user=5;
+
+select links.* from links, user where links.user=user.id and user.name="wasabi"
+```
+
+## Indexes
+sequential scans (slow with a lot of data)<br>
+links = [ link1, link2, link3...]<br>
+index can increase the speed of queries
+```
+index = [key:value,.....
+```
+
+## Examples
+```sql
+explain analyze select name from hotels where id = 192343;
+create index hotel_id on hotel(id);     # that will boost the speed of
+drop index hotel_id;
+```
+
+## Indexes for sorting
+hash table - not sorted, constant time lookup
+
+tree - sorted looks up are slower $logn$
