@@ -76,3 +76,12 @@ drop index hotel_id;
 hash table - not sorted, constant time lookup
 
 tree - sorted looks up are slower $logn$
+
+## Scaling Database
+Replicating database
+share
+## ACID
+- atomicity
+- consistency
+- isolation
+- durability
